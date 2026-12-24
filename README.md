@@ -64,23 +64,111 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SEO Toolkit Europe is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+SEO Toolkit Europe (seotoolkit.eu) is an independent site run by Rainer Lang in Ellwangen, Germany, that publishes SEO tool guides and plan prices for the German, Polish, Dutch and Swedish markets in local currency with VAT. It also offers a backlink lookup built on its own Common Crawl domain graph, a one-page SEO check, and a free remote MCP server (Streamable HTTP, no account) at https://seotoolkit.eu/mcp exposing read-only tools for referring domains, live on-page SEO checks, SEO suite plan comparisons and typical SEO audit costs in Poland.
 
-**Areas:** Company
+**Areas:** Company · SEO · Search Engine Optimization · Backlinks · Pricing Comparison · MCP · Europe · Common Crawl
 
 ## SEO Toolkit Europe on APIs.io
 
 Everything profiled for SEO Toolkit Europe is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/seotoolkit-eu/](https://apis.io/providers/seotoolkit-eu/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SEO Toolkit Europe MCP Server](https://apis.io/apis/seotoolkit-eu/seo-toolkit-europe-mcp/) — Remote MCP server (Streamable HTTP, no account) with four read-only tools - lookup_backlinks (referring domains of a domain from the site's Common Crawl…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [check_page_seo input](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-check-page-seo-input/)
+- [check_page_seo output](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-check-page-seo-output/)
+- [compare_seo_tool_plans input](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-compare-seo-tool-plans-input/)
+- [compare_seo_tool_plans output](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-compare-seo-tool-plans-output/)
+- [estimate_seo_audit_cost input](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-estimate-seo-audit-cost-input/)
+- [estimate_seo_audit_cost output](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-estimate-seo-audit-cost-output/)
+- [lookup_backlinks input](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-lookup-backlinks-input/)
+- [lookup_backlinks output](https://apis.io/schemas/seotoolkit-eu/seotoolkit-eu-lookup-backlinks-output/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SEO Toolkit Europe Authentication](https://apis.io/security/seotoolkit-eu/seotoolkit-eu-authentication/)
+- [SEO Toolkit Europe Domain Security](https://apis.io/security/seotoolkit-eu/seotoolkit-eu-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SEO Toolkit Europe Plans Pricing](https://apis.io/plans/seotoolkit-eu/seotoolkit-eu-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SEO Toolkit Europe Rate Limits](https://apis.io/rate-limits/seotoolkit-eu/seotoolkit-eu-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://seotoolkit.eu/)
+- [Documentation](https://seotoolkit.eu/en/ai-assistants/)
+- [Support](https://seotoolkit.eu/de/kontakt/)
+- [Terms of service](https://seotoolkit.eu/en/terms/)
+- [Privacy policy](https://seotoolkit.eu/en/privacy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/seotoolkit-eu/](https://apis.io/providers/seotoolkit-eu/).
+**Kin Score 27.2** — thin · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 14.3 |
+| Contract governance | 16.4 |
+| Operational transparency | 17.1 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 32.3 |
+
+**Agent readiness 8.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/seotoolkit-eu/](https://apis.io/providers/seotoolkit-eu/).
 
 ## How this profile is made
 
