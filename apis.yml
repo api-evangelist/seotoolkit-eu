@@ -1,0 +1,30 @@
+aid: seotoolkit-eu
+name: SEO Toolkit Europe
+description: 'SEO Toolkit Europe is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/seotoolkit-eu/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://seotoolkit.eu/
+x-submission-notes: 'OWNER SUBMISSION. MCP server (Streamable HTTP, no login): https://seotoolkit.eu/mcp
+  llms.txt: https://seotoolkit.eu/llms.txt Four read-only tools: referring domains of a domain from the
+  Common Crawl domain graph, a live on-page SEO check of a public URL, plan prices of nine SEO suites
+  in EUR, PLN or SEK with VAT, and typical SEO audit costs in Poland. Free to use. An earlier entry of
+  today gave our GitHub repo as documentation URL and was matched to github.com; please use this one.'
+x-submission-probe: 2026-12-24 root 200, invented path 404; https://seotoolkit.eu/mcp 405  0; /llms.txt
+  200 text/plain 2363; /mcp 405  0
